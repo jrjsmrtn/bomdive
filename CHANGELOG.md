@@ -17,6 +17,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `main` requires five status checks with admins enforced: it advances by a release PR from
   `develop`, and a direct push is refused. Verified by attempting one.
+- CI: Dependabot updates to `anchore/sbom-action/download-syft` 0.24.3, `ossf/scorecard-action`
+  2.5.0, `actions/upload-artifact` 7.0.2, `actions/setup-python` 7.1.0,
+  `sigstore/cosign-installer` 4.1.3, and `golang.org/x/term` 0.48.0
+
+### Fixed
+
+- Conformance: the weekly run on `main` has failed since at least 2026-10-12, because the corpus
+  fetch ran `gh` unauthenticated and wrote nothing, which the anti-vacuous guard refuses. The job
+  now passes `GH_TOKEN`, and installs the schema validator's imports from a pinned
+  `testdata/requirements.txt`. Both fixes sat on `develop` until this release
+
+### Security
+
+- `golang.org/x/text` 0.41.0, for GO-2026-6629 (a panic parsing crafted input in
+  `x/text/secure/precis`). govulncheck found the vulnerable symbol unreachable from bomdive's code;
+  the bump clears the module-level finding OpenSSF Scorecard reports
 
 ## [0.1.2] - 2026-09-18
 
