@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-06
+
 ### Added
 
 - Fuzz targets for the parser and the BOM-Link resolver, the code that reads documents nobody here
@@ -357,7 +359,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `man`, and GitHub repository search on 2026-09-10. (`lsxbom` was itself renamed to `bomdive` on
   2026-09-17 — see ADR-0010; this entry records what was checked at the time.)
 
-[Unreleased]: https://github.com/jrjsmrtn/bomdive/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/jrjsmrtn/bomdive/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/jrjsmrtn/bomdive/releases/tag/v0.1.3
 [0.1.2]: https://github.com/jrjsmrtn/bomdive/releases/tag/v0.1.2
 [0.1.1]: https://github.com/jrjsmrtn/bomdive/releases/tag/v0.1.1
 [0.1.0]: https://github.com/jrjsmrtn/bomdive/releases/tag/v0.1.0
